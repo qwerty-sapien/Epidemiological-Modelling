@@ -4,8 +4,6 @@ Link: https://doi.org/10.1007/978-981-19-7222-5_42
 
 This project requires Python 3.8+ and the following libraries. You can install them using `pip`:
 
-Libraries Used:
-
 numpy – numerical computations 
 
 matplotlib – plotting and visualization
